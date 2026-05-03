@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  voice-agent:
+    build: .
+    ports:
+      - "8001:8001"
+    
+    env_file:
+      - .env
+    restart: unless-stopped
